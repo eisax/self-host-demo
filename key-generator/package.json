@@ -5,7 +5,7 @@
   "description": "Creates RSA key pairs for JWT signing in PowerSync self hosted demo",
   "main": "dist/index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node init && node src/index.js"
   },
   "keywords": [],
   "devDependencies": {
